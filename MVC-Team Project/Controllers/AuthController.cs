@@ -2,7 +2,7 @@
 using Microsoft.AspNetCore.Mvc;
 using MVC_Team_Project.Models;
 using MVC_Team_Project.Services.Auth;
-using MVC_Team_Project.View_Models;
+using MVC_Team_Project.View_Models;     
 
 namespace MVC_Team_Project.Controllers
 {
